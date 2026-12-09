@@ -1,0 +1,192 @@
+{
+  "nodes": {
+    "aeson": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1696672841,
+        "narHash": "sha256-OTuJENv5I+9bWy6crllDm1lhkncmye33SCiqh1Sb50s=",
+        "owner": "simplex-chat",
+        "repo": "aeson",
+        "rev": "aab7b5a14d6c5ea64c64dcaee418de1bb00dcc2b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "simplex-chat",
+        "repo": "aeson",
+        "rev": "aab7b5a14d6c5ea64c64dcaee418de1bb00dcc2b",
+        "type": "github"
+      }
+    },
+    "direct-sqlcipher": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790613081,
+        "narHash": "sha256-ftybaz8mY5sI4IkDqaMqIvXwwS0/mnmI31MHdRBTHmU=",
+        "owner": "simplex-chat",
+        "repo": "direct-sqlcipher",
+        "rev": "2330df3dc8c4b660674d3c02d76bb86f66c2abee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "simplex-chat",
+        "repo": "direct-sqlcipher",
+        "rev": "2330df3dc8c4b660674d3c02d76bb86f66c2abee",
+        "type": "github"
+      }
+    },
+    "disko": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796676218,
+        "narHash": "sha256-EyuYIgWgkbFl8xgHlIFr/5bZLhodge8AYVWKnc/bGm8=",
+        "owner": "nix-community",
+        "repo": "disko",
+        "rev": "4c5311618475463ea759d4a6f8db95e135e665e4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "disko",
+        "type": "github"
+      }
+    },
+    "mujo-mq": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794934142,
+        "narHash": "sha256-iBTvahNIBfDXnTUEjC8o09afTGkX8X+3i0mCXmkaDoc=",
+        "ref": "refs/heads/main",
+        "rev": "4f1ac9ba62e4a2a9a6693f92f7b04c1293e98733",
+        "revCount": 2239,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/mujo-org/mujo-mq"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/mujo-org/mujo-mq"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796465000,
+        "narHash": "sha256-XLk/3XG8HewsCup96zvoSelliDgIY5J/uQJTBHFRLLk=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c8885d2a398f53541d10ffc942829889bb43c941",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-hs": {
+      "locked": {
+        "lastModified": 1720535198,
+        "narHash": "sha256-zwVvxrdIzralnSbcpghA92tWu2DV2lwv89xZc8MTrbg=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "205fd4226592cc83fd4c0885a3e4c9c400efabb5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "205fd4226592cc83fd4c0885a3e4c9c400efabb5",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "aeson": "aeson",
+        "direct-sqlcipher": "direct-sqlcipher",
+        "disko": "disko",
+        "mujo-mq": "mujo-mq",
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-hs": "nixpkgs-hs",
+        "socks": "socks",
+        "sqlcipher-simple": "sqlcipher-simple",
+        "wai-simplex": "wai-simplex",
+        "wai-yesod": "wai-yesod"
+      }
+    },
+    "socks": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1673127458,
+        "narHash": "sha256-aEgouR5om+yElV5efcsLi+4plvq7qimrOTOkd7LdWnk=",
+        "owner": "simplex-chat",
+        "repo": "hs-socks",
+        "rev": "a30cc7a79a08d8108316094f8f2f82a0c5e1ac51",
+        "type": "github"
+      },
+      "original": {
+        "owner": "simplex-chat",
+        "repo": "hs-socks",
+        "rev": "a30cc7a79a08d8108316094f8f2f82a0c5e1ac51",
+        "type": "github"
+      }
+    },
+    "sqlcipher-simple": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1692735557,
+        "narHash": "sha256-9JV2odagCkUWUGEe8dWmqHfjcBmn6rf6FAEBhxo6Gfw=",
+        "owner": "simplex-chat",
+        "repo": "sqlcipher-simple",
+        "rev": "a46bd361a19376c5211f1058908fc0ae6bf42446",
+        "type": "github"
+      },
+      "original": {
+        "owner": "simplex-chat",
+        "repo": "sqlcipher-simple",
+        "rev": "a46bd361a19376c5211f1058908fc0ae6bf42446",
+        "type": "github"
+      }
+    },
+    "wai-simplex": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792909065,
+        "narHash": "sha256-69eHWG/5C4XV2TP0uq4KZwB5FnT3OR0+bPOubt2QBNo=",
+        "owner": "simplex-chat",
+        "repo": "wai",
+        "rev": "63667cb577d09c967ddcd945e42c324872dfeb7d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "simplex-chat",
+        "repo": "wai",
+        "rev": "63667cb577d09c967ddcd945e42c324872dfeb7d",
+        "type": "github"
+      }
+    },
+    "wai-yesod": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1727142608,
+        "narHash": "sha256-fQmWamDI1OHmnWZKsROukFh6JAUCi7IyjjJ5J2+9bLI=",
+        "owner": "yesodweb",
+        "repo": "wai",
+        "rev": "ec5e017d896a78e787a5acea62b37a4e677dec2e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yesodweb",
+        "repo": "wai",
+        "rev": "ec5e017d896a78e787a5acea62b37a4e677dec2e",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
